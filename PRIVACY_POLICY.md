@@ -30,7 +30,3 @@ refer to archive.today for how it handles archived URLs.
 ## Data retention
 
 Detour Reader itself stores no user data. The extension keeps no records.
-
-## Contact
-
-Questions about this policy: ognjen.bozickovic.ext@chaptr.com
