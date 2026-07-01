@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1280, 800
 BG = (243, 244, 246)       # light gray
-INDIGO = (22, 163, 74)     # green-600 (kept var name for brevity)
+INDIGO = (236, 112, 31)    # #EC701F orange (kept var name for brevity)
 DARK = (31, 41, 55)
 GRAY = (107, 114, 128)
 

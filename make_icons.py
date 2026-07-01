@@ -2,7 +2,7 @@
 """Generate the Detour Reader icon set.
 
 Renders the Font Awesome "reply" glyph (free solid), rotated 90 degrees so it
-points UP, in white on a green rounded square. Draws at 4x and downsamples for
+points UP, in white on an orange rounded square. Draws at 4x and downsamples for
 crisp edges at every size.
 
 No SVG library is available, so we parse the glyph path ourselves, flatten its
@@ -13,7 +13,7 @@ import math
 from PIL import Image, ImageDraw
 
 S = 1024                       # supersample canvas
-GREEN = (22, 163, 74, 255)     # #16A34A  (tailwind green-600)
+ORANGE = (236, 112, 31, 255)   # #EC701F
 WHITE = (255, 255, 255, 255)
 SIZES = [16, 32, 48, 128]
 
@@ -141,7 +141,7 @@ def build():
     d = ImageDraw.Draw(img)
 
     m = int(S * 0.06)
-    d.rounded_rectangle([m, m, S - m, S - m], radius=int(S * 0.22), fill=GREEN)
+    d.rounded_rectangle([m, m, S - m, S - m], radius=int(S * 0.22), fill=ORANGE)
 
     glyph = fit(rotate90_cw(flatten(FA_REPLY)), S, margin_frac=0.27)
     d.polygon(glyph, fill=WHITE)
